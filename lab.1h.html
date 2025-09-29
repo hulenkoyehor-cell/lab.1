@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>project</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/icon.ico" type="image/x-icon" />
+</head>
+
+<body>
+    <header>
+        <h1>Золотий м'яч 2025</h1>
+        <nav>
+            <ul>
+                <li><a href="#finalist">Фіналісти</a></li>
+                <li><a href="#winer">Хто ж стап переможцем?</a></li>
+                <li><a href="#contact">Зворотний зв’язок</a></li>
+                <li><a href="#opituvanya">Опитувальник</a></li>
+                <li><a href="#login">Авторизація</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="finalist">
+            <h2>Фіналісти </h2>
+            <div class="finalict">
+                <article class="finalist">
+                    <img src="img/6176d330-97fe-11f0-bbd1-054b8823316c.jpg.webp" alt="Усман Дембеле" class="small-img">
+                    <h3>Усман Дембеле</h3>
+                    <p>*Усман Дембеле — французький футболіст, вінгер клубу Paris Saint-Germain. У сезоні 2024/25 він став одним із ключових гравців ПСЖ і допоміг команді вперше в історії виграти Лігу чемпіонів УЄФА.
+                         В цьому турнірі Дембеле провів 15 матчів, забив 8 голів і віддав 6 результативних передач. Загалом за сезон на його рахунку понад 30 забитих м’ячів у всіх змаганнях.
+                          Його яскраві виступи привели до того, що у 2025 році він був удостоєний престижної нагороди — «Золотий м’яч».</p>
+                </article>
+                <article class="films">
+                    <img src="img/18-yamal-cartoon.jpg" alt="Lamine Yamal" class="small-img">
+                    <h3>Ламін Ямал</h3>
+                    <p>*Ламін Ямаль — іспанський футболіст, вихованець академії FC Barcelona, який уже у 16 років став основним гравцем першої команди. 
+                        У сезоні 2024/25 він провів понад 30 матчів у Ла Лізі, де забив 9 голів і віддав 13 асистів, а загалом за сезон у всіх турнірах відзначився більш ніж 15 забитими м’ячами. 
+                        Ямаль вважається одним із найталановитіших молодих гравців світу та вже двічі отримував Kopa Trophy — нагороду найкращому футболісту світу до 21 року.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="winer">
+            <h2>Хто ж став переможцем?</h2>
+            <article>
+                <h3>Переможець</h3>
+                <p>*Попри конкуренцію з боку молодих талантів, як-от Ламін Ямаль, саме Усман Дембеле став головним героєм сезону. 
+                    Він не лише показав високу результативність, а й був лідером Paris Saint-Germain на шляху до історичної перемоги в Лізі чемпіонів. 
+                    Його голи та асисти у вирішальних матчах стали ключем до успіху клубу. Саме трофей ЛЧ, разом із видатною особистою статистикою, схилив терези на його користь і зробив його володарем «Золотого м’яча 2025 року».</p>
+            </article>
+            <article>
+                <h3>Друге місце</h3>
+                <p>*Ламін Ямаль мав видатний сезон і вразив світ своєю грою у такому молодому віці, однак головного аргументу для здобуття «Золотого м’яча» йому забракло — великого клубного трофея.
+                     Його «Барселона» не виграла Лігу чемпіонів, тоді як Усман Дембеле став лідером Paris Saint-Germain, який уперше в історії взяв цей турнір. 
+                     Саме вирішальна роль у здобутті головного європейського кубка і забезпечила Дембеле перемогу, а Ямалю принесла друге місце.</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Зворотний зв’язок</h2>
+            <form>
+                <label for="name">Ім’я:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Відправити</button>
+            </form>
+        </section>
+
+
+        <section id="opituvanya">
+            <h2>Опитувальник</h2>
+            <form>
+                <label for="login">Логін:</label>
+                <input type="text" id="login" name="login" required maxlength="20">
+                <label for="survey-email">Email:</label>
+                <input type="email" id="survey-email" name="survey-email" required>
+                <label for="msg">Повідомлення:</label>
+                <textarea id="msg" name="msg"></textarea>
+                <label for="select">Виберіть варіант:</label>
+                <select id="select" name="select">
+          <option value="default" selected>Варіант 1</option>
+          <option value="2">Варіант 2</option>
+        </select>
+                <fieldset>
+                    <legend>Оберіть стать:</legend>
+                    <label><input type="radio" name="gender" value="male" required> Чоловік</label>
+                    <label><input type="radio" name="gender" value="female"> Жінка</label>
+                </fieldset>
+                <label><input type="checkbox" name="agree" required> Погоджуюсь з умовами</label>
+                <button type="submit">Відправити</button>
+                <button type="reset">Очистити</button>
+            </form>
+        </section>
+
+        <section id="login">
+            <h2>Авторизація</h2>
+            <form>
+                <label for="auth-email">Email:</label>
+                <input type="email" id="auth-email" name="auth-email" required placeholder="email@example.com">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" name="password" required minlength="6" placeholder="Мінімум 6 символів">
+                <button type="submit">Увійти</button>
+                <button type="reset">Очистити</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Гуленко</p>
+    </footer>
+</body>
+
+</html>
